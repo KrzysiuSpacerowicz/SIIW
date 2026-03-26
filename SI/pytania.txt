@@ -1,0 +1,2 @@
+kryterium aspiracji
+dijkstra a A* (heurystyka)
